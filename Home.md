@@ -1,4 +1,4 @@
-_Cue up a masterpiece. Curate a playlist. Share it all with your friends._
+Cue up a masterpiece. Curate a playlist. Share it all with your friends.
 
 [Live Demo](#)
 
