@@ -1,4 +1,4 @@
-Proposal
+# Proposal
 
 * [Wireframes](https://github.com/sonataFarm/sonatafy/wiki/Wireframes)
 * [MVPs](https://github.com/sonataFarm/sonatafy/wiki/MVPs)
