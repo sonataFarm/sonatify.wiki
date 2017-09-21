@@ -1,7 +1,7 @@
 # Proposal
 
 * [Wireframes](https://github.com/sonataFarm/sonatafy/wiki/Wireframes)
-* [MVPs](https://github.com/sonataFarm/sonatafy/wiki/MVPs)
+* [MVPs](https://github.com/sonataFarm/sonatafy/wiki/MVP-Features)
 * [Database Schema](https://github.com/sonataFarm/sonatafy/wiki/Database-Schema)
 * [Component Hierarchy](https://github.com/sonataFarm/sonatafy/wiki/Component-Hierarchy)
 * [Routes](https://github.com/sonataFarm/sonatafy/wiki/Routes)
