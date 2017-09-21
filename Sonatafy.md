@@ -1,5 +1,3 @@
-# Sonatafy
-
 _Cue up a masterpiece. Curate a playlist. Share it all with your friends._
 
 [Live Demo](#)
