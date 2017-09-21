@@ -12,4 +12,4 @@ _Cue up a masterpiece. Curate a playlist. Share it all with your friends._
 * [Routes](https://github.com/sonataFarm/sonatafy/wiki/Routes)
 * [Sample State Shape](https://github.com/sonataFarm/sonatafy/wiki/Sample-State-Shape)
 
-Resources
+## Resources
