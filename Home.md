@@ -5,11 +5,11 @@ _Cue up a masterpiece. Curate a playlist. Share it all with your friends._
 [Live Demo](#)
 
 ## Proposal
-* Wireframes
-* MVPs
-* Database Schema
-* Component Hierarchy
-* Routes
-* Sample State Shape
+* [Wireframes](https://github.com/sonataFarm/sonatafy/wiki/Wireframes)
+* [MVPs](https://github.com/sonataFarm/sonatafy/wiki/MVPs)
+* [Database Schema](https://github.com/sonataFarm/sonatafy/wiki/Database-Schema)
+* [Component Hierarchy](https://github.com/sonataFarm/sonatafy/wiki/Component-Hierarchy)
+* [Routes](https://github.com/sonataFarm/sonatafy/wiki/Routes)
+* [Sample State Shape](https://github.com/sonataFarm/sonatafy/wiki/Sample-State-Shape)
 
 Resources
