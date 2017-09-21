@@ -1,3 +1,5 @@
+Proposal
+
 * [Wireframes](https://github.com/sonataFarm/sonatafy/wiki/Wireframes)
 * [MVPs](https://github.com/sonataFarm/sonatafy/wiki/MVPs)
 * [Database Schema](https://github.com/sonataFarm/sonatafy/wiki/Database-Schema)
