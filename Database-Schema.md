@@ -33,6 +33,7 @@ a `playlist`:
 |-------------|---------|-----------------|
 | track_id    | integer | not null, index |
 | playlist_id | integer | not null, index |
+| ord         | integer | not null, index |
 
 ## tracks
 
