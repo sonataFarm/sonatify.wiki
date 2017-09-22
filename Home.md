@@ -1,4 +1,4 @@
-With classical albums and their multiple composers and performers, Spotify doesn't always cut it. Thankfully, there's Sonatafy. Cue up your favorite masterpieces, curate your own playlists, and share it all with your friends.
+For a classical album with a composer and many performers, Spotify doesn't always cut it. Thankfully, now there's Sonatafy. 
 
 [Live Demo](#)
 
