@@ -93,6 +93,10 @@ a `performer`:
 | performer_id | integer | not null, index |
 | album_id     | integer | not null, index |
 
+a `credit`:
+* belongs to `performer`
+* belongs to `album`
+
 ## follows
 
 | column name     | type   | constraints             |
@@ -104,8 +108,3 @@ a `performer`:
 a `follow`:
 * belongs to `follower`
 * belongs to `followed user`
-
-
-a `credit`:
-* belongs to `performer`
-* belongs to `album`
