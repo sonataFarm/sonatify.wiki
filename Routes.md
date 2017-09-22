@@ -1,7 +1,7 @@
 # Routes
 
 ## API Routes
-
+```js
 * GET    /users/:id      // get users info
 * GET    /users/current  // get current user's info (includes followed users)
 * POST   /users          // create new user
@@ -14,6 +14,7 @@
 * GET    /albums/:id     // get album info
 * GET    /composers/:id  // get composer info
 * GET    /performers/:id // get performers info
+```
 
 ## API Documentation
 
