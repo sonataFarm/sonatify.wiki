@@ -18,6 +18,7 @@
 |-----------------|--------|-------------------------|
 | id              | integer| primary key             |
 | username        | string | unique, not null, index |
+| email           | string | unique, not null        |
 | password_digest | string | not null                |
 | session_token   | string | not null, index         |
 
