@@ -8,6 +8,11 @@
 | password_digest | string | not null                |
 | session_token   | string | not null                |
 
+a `user`:
+* has many `playlists`
+* has many `followed users`
+* has many `follows`
+
 ## tracks
 
 | column name | type    | constraints     |
@@ -17,6 +22,11 @@
 | url         | string  | not null        |
 | album_id    | int     | not null        |
 
+a `track`:
+* belongs to `album`
+* has many `playlistings`
+* has many `playlists` (through `playlistings`)
+
 ## albums
 
 | column name | type    | constraints     |
@@ -24,7 +34,14 @@
 | id          | integer | primary key     |
 | title       | string  | not null, index |
 | url         | string  | not null        |
-| album_id    | int     | not null        |
+| composer_id | integer | not null, index |
+| album_id    | int     | not null, index |
+
+an `album`:
+* has many `tracks`
+* belongs to `composer`
+* has many `credits`
+* has many `performers` (through `credits`)
 
 ## composers
 
@@ -33,12 +50,19 @@
 | id   | integer | primary key     |
 | name | string  | not null, index |
 
+a `composer`:
+* has many `albums`
+
 ## performers
 
 | column name | type    | constraints     |
 |------|---------|-----------------|
 | id   | integer | primary key     |
 | name | string  | not null, index |
+
+a `performer`:
+* has many `credits`
+* has many `albums` (through `credits`)
 
 ## playlists
 
@@ -47,6 +71,11 @@
 | id      | integer | primary key     |
 | name    | string  | not null, index |
 | user_id | integer | not null, index |
+
+a `playlist`:
+* belongs to `user`
+* has many `playlistings`
+* has many `tracks` (through `playlistings`)
 
 ## playlistings
 
@@ -62,3 +91,7 @@
 | id           | integer | primary key     |
 | performer_id | integer | not null, index |
 | album_id     | integer | not null, index |
+
+a `credit`:
+* belongs to `performer`
+* belongs to `album`
