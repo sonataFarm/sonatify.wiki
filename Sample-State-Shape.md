@@ -10,8 +10,8 @@
       history: [49, 2, ...]  // history[0] is most recently played track
     }
     feature: {
-      featuredPerformers: [1, 6, ...], // performers featured in performer explore view
-      featuredComposers: [27, 4, ...], // albums displayed on composer explore view
+      performers: [1, 6, ...],
+      composers: [27, 4, ...]
     }
     loading: false
   }
