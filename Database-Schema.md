@@ -19,7 +19,7 @@ a `user`:
 | column name | type    | constraints     |
 |---------|---------|-----------------|
 | id      | integer | primary key     |
-| name    | string  | not null, index |
+| title   | string  | not null, index |
 | user_id | integer | not null, index |
 
 a `playlist`:
