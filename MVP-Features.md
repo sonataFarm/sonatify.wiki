@@ -8,7 +8,7 @@ Sonatafy is a music community where classical music lovers will find masterpiece
   * Bonus: see follows' recently-played tracks 
 ### Track Search
   * Search by track title, artist
-### Track Play
+### Continuous Track Play
   * Player controls: play, pause, next track, previous track
   * Bonus: next/previous tracks
   * Bonus: volume controls
