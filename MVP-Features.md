@@ -1,4 +1,4 @@
-Sonatafy is a music-sharing community for classical music lovers. Users can listen to great classical music, create and share their own playlists, and follow their friends' playlists. 
+Sonatafy is a music community where classical music lovers can search for masterpieces by their favorite composers and recordings from the favorite artists. Create and your own playlists, share them with the world and find new friends with similar ears. 
 
 ### Playlist CRUD Operations
   * Ability to create, modify and delete playlists
