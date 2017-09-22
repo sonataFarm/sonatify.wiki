@@ -30,7 +30,7 @@
         * ```Time```
         * ```ProgressBar```
   * ```MainContent```
-    * ```one of:```
+    * one of:
       * ```Explore```
       * ```PlaylistDetail```
       * ```UserDetail```
