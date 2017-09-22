@@ -56,7 +56,6 @@ a `track`:
 | title       | string  | not null, index |
 | img_url     | string  | not null        |
 | composer_id | integer | not null, index |
-| album_id    | int     | not null, index |
 
 an `album`:
 * has many `tracks`
