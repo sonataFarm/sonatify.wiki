@@ -1,5 +1,5 @@
 # Wireframes
-## Home - Detail 
+## Main Page - Detail 
 ![Home](https://github.com/sonataFarm/sonatify/blob/master/mocks/home.png)
 ## Landing Page
 ![Landing Page](https://github.com/sonataFarm/sonatify/blob/master/mocks/landing.png)
