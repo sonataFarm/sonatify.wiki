@@ -35,6 +35,10 @@ a `playlist`:
 | playlist_id | integer | not null, index |
 | ord         | integer | not null, index |
 
+a `playlisting`:
+* belongs to `user`
+* belongs to `track`
+
 ## tracks
 
 | column name | type    | constraints     |
