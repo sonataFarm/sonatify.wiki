@@ -1,7 +1,7 @@
 ## Frontend Routes:
 
 ```js
-GET / // homepage if logged-in; else landing page
+GET /   // homepage if logged-in; else landing page
 GET /login
 GET /signup
 GET /explore        
