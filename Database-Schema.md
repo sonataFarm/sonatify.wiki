@@ -4,11 +4,12 @@
 
 | column name     | type   | constraints             |
 |-----------------|--------|-------------------------|
+| id              | integer| primary key             |
 | username        | string | unique, not null, index |
 | password_digest | string | not null                |
 | session_token   | string | not null, index         |
 
-a `user`:
+a `user` represents a registered Sonatafy user. 'user':
 * has many `playlists`
 * has many `followed users`
 * has many `follows`
