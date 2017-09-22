@@ -4,7 +4,7 @@
 ![Landing Page](https://github.com/sonataFarm/sonatify/blob/master/mocks/landing.png)
 ## Landing Page - form
 ![Landing Page - form](https://github.com/sonataFarm/sonatify/blob/master/mocks/landing-form.png)
-## Home 
+## Home - Detail 
 ![Home](https://github.com/sonataFarm/sonatify/blob/master/mocks/home.png)
 ## Playlist Show
 ![Playlist Show](https://github.com/sonataFarm/sonatify/blob/master/mocks/playlist-show.png)
