@@ -5,11 +5,14 @@
 GET    /users/:id      // get users info
 GET    /users/current  // get current user's info (includes followed users)
 POST   /users          // create new user
+
 POST   /session        // log in
 DELETE /session        // log out
+
 GET    /playlists/:id  // get playlist info
 POST   /playlists      // create new playlist
 DELETE /playlists/:id  // destroy a playlist
+
 GET    /tracks/:id     // get track info
 GET    /albums/:id     // get album info
 GET    /composers/:id  // get composer info
