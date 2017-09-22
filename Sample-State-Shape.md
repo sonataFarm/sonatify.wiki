@@ -1,3 +1,5 @@
+```js
+
 {
   ui: {
     player: {
@@ -74,3 +76,5 @@
     app: ["Unable to load selected track"]
   },
 }
+
+```
