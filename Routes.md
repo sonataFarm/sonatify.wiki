@@ -1,29 +1,25 @@
-# Routes
+## API Routes:
 
-## API Routes
-```js
 GET    /users/:id      // get users info
 GET    /users/current  // get current user's info (includes followed users)
 POST   /users          // create new user
-
 POST   /session        // log in
 DELETE /session        // log out
-
 GET    /playlists/:id  // get playlist info
 POST   /playlists      // create new playlist
 DELETE /playlists/:id  // destroy a playlist
-
 GET    /tracks/:id     // get track info
 GET    /albums/:id     // get album info
 GET    /composers/:id  // get composer info
 GET    /performers/:id // get performers info
-```
 
 ## API Documentation
 
-## /users
+## ```/users```
 
-### GET /users/:id // get user info
+### ```GET /users/:id```
+Gets user information:
+```js
   GET /users/1
   => {
     "1": {
@@ -33,8 +29,11 @@ GET    /performers/:id // get performers info
       "image_url": "/fd2575b94e9eae453aa826fbe1c8435caf66dca3"
     }
   }
+```
 
-### GET /users/current // get current user info (includes followed users)
+### ```GET /users/current```
+Gets current user info (includes followed users):
+```js
   GET /users/current
   => {
     "1": {
@@ -45,8 +44,11 @@ GET    /performers/:id // get performers info
       "followed_users": [299, 306, 690, 835]
     }
   }
+```
 
-### POST /users // create new user
+### ```POST /users```
+Creates new user:
+```js
   POST/users(
     data: {
       user: {
@@ -59,10 +61,13 @@ GET    /performers/:id // get performers info
     redirect to /users/current
   => on failure:
     respond with errors
+```
 
-## /session
+## ```/session```
 
-### POST /session // log out
+### ```POST /session```
+Logs in:
+```js
   POST /session(
     data: {
       user: {
@@ -75,17 +80,23 @@ GET    /performers/:id // get performers info
     redirect to /users/current
   => on failure:
     respond with errors
+```
 
-### DELETE /session // log out
+### ```DELETE /session```
+Logs out:
+```js
   DELETE /session
   => on success:
     redirect to /users/current
   => on failure:
     respond with errors
+```
 
-## /playlists
+## ```/playlists```
 
-### GET /playlists/:id // get playlist info
+### ```GET /playlists/:id```
+Gets playlist information:
+```js
   GET /playlists/511
   => {
       "511": {
@@ -94,8 +105,11 @@ GET    /performers/:id // get performers info
         "tracks": [555, 338, 502, 388],
         "user_id": "298"
     }
+```
 
-### POST /playlists // create new playlist
+### ```POST /playlists```
+Creates new playlist:
+```js
   POST /playlists(
     data: {
       playlist: {
@@ -108,17 +122,23 @@ GET    /performers/:id // get performers info
     redirect to /playlists/:id
   => on failure:
     respond with errors
+```
 
-### DELETE /playlists/:id // destroy a playlist
+### ```DELETE /playlists/:id```
+Destroys a playlist:
+```js
   DELETE /playlists/72
   => on success:
     respond with empty array
   => on failure:
     respond with errors
+```
 
-## /tracks
+## ```/tracks```
 
-### GET /tracks/:id // get track info
+### ```GET /tracks/:id```
+Gets track info:
+```js
   GET/tracks/948
   => {
       "948": {
@@ -128,10 +148,13 @@ GET    /performers/:id // get performers info
         "album": 274
       }
     }
+```
 
-## /albums
+## ```/albums```
 
-### GET /albums/:id // get album info
+### ```GET /albums/:id```
+Gets album info:
+```js
   GET /albums/274
   => {
       "274": {
@@ -143,10 +166,13 @@ GET    /performers/:id // get performers info
         "performers": [99, 101, 700]
       }
     }
+```
 
-## /composers
+## ```/composers```
 
-### GET /composers/:id // get composer info
+### ```GET /composers/:id```
+Gets composer info:
+```js
   GET /composers/7
   => {
       "7": {
@@ -154,10 +180,13 @@ GET    /performers/:id // get performers info
         "name": "Ludwig Van Beethoven"
       }
     }
+```
 
-## /performers
+## ```/performers```
 
-### GET /performers/:id // get performer info
+### ```GET /performers/:id```
+Gets performer info:
+```js
   GET /performers/99
   => {
       "99": {
@@ -165,3 +194,4 @@ GET    /performers/:id // get performers info
         "name": "Martha Argerich"
       }
     }
+```
