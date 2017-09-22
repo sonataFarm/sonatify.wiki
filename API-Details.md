@@ -27,6 +27,7 @@ Gets user information:
     "1": {
       "id": 1,
       "username": "wolfiemoz",
+      "email": "wamozart@aol.com",
       "playlists": [767, 296, 294, 566], // ?
       "image_url": "/fd2575b94e9eae453aa826fbe1c8435caf66dca3"
     }
@@ -41,6 +42,7 @@ Gets current user info (includes followed users):
     "1": {
       "id": 1,
       "username": "wolfiemoz",
+      "email": "wamozart@aol.com",
       "playlists": [767, 296, 294, 566], // ?
       "image_url": "/fd2575b94e9eae453aa826fbe1c8435caf66dca3",
       "followed_users": [299, 306, 690, 835]
@@ -55,6 +57,7 @@ Creates new user:
     data: {
       user: {
         username: "wolfiemoz",
+        email: "wamozart@aol.com",
         password: "symphonie123"
       }
     }
