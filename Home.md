@@ -1,4 +1,4 @@
-A classical album has a composer and many performers, but that information gets lost in the mix with Spotify. Thankfully, now there's Sonatify. 
+A classical recording has a composer and one or more performers, but sometimes with Spotify these details get lost in the shuffle. Thankfully, now there's Sonatify. 
 
 [Live Demo](#)
 
