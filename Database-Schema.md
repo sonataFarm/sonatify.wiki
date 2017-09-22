@@ -54,7 +54,7 @@ a `track`:
 |-------------|---------|-----------------|
 | id          | integer | primary key     |
 | title       | string  | not null, index |
-| url         | string  | not null        |
+| img_url     | string  | not null        |
 | composer_id | integer | not null, index |
 | album_id    | int     | not null, index |
 
