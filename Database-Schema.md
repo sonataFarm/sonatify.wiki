@@ -9,7 +9,7 @@
 | password_digest | string | not null                |
 | session_token   | string | not null, index         |
 
-a `user` represents a registered Sonatafy user. 'user':
+a `user`:
 * has many `playlists`
 * has many `followed users`
 * has many `follows`
