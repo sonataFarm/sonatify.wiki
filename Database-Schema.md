@@ -1,5 +1,17 @@
 # Database Schema
 
+## Tables
+* users
+* playlists
+* playlistings
+* tracks
+* albums
+* composers
+* performers
+* credits
+* follows
+
+
 ## users
 
 | column name     | type   | constraints             |
