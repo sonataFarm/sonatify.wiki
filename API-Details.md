@@ -1,18 +1,18 @@
 ## API Routes:
 
 ```js
-GET    /users/:id      // get users info
-GET    /users/current  // get current user's info (includes followed users)
-POST   /users          // create new user
-POST   /session        // log in
-DELETE /session        // log out
-GET    /playlists/:id  // get playlist info
-POST   /playlists      // create new playlist
-DELETE /playlists/:id  // destroy a playlist
-GET    /tracks/:id     // get track info
-GET    /albums/:id     // get album info
-GET    /composers/:id  // get composer info
-GET    /performers/:id // get performers info
+GET    api/users/:id      // get users info
+GET    api/users/current  // get current user's info (includes followed users)
+POST   api/users          // create new user
+POST   api/session        // log in
+DELETE api/session        // log out
+GET    api/playlists/:id  // get playlist info
+POST   api/playlists      // create new playlist
+DELETE api/playlists/:id  // destroy a playlist
+GET    api/tracks/:id     // get track info
+GET    api/albums/:id     // get album info
+GET    api/composers/:id  // get composer info
+GET    api/performers/:id // get performers info
 ```
 
 ## Route Details
