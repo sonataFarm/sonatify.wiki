@@ -19,3 +19,6 @@ A classical recording has a composer and one or more performers, but sometimes w
 ### Dynamic typing
   * https://www.npmjs.com/package/react-typewriter
   * https://github.com/jstejada/react-typist
+
+### User avatars
+  * https://richonrails.com/articles/getting-a-user-s-gravatar
