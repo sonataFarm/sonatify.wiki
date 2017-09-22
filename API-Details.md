@@ -63,7 +63,7 @@ Creates new user:
     }
   )
   => on success:
-    redirect to /users/current
+    render /users/current
   => on failure:
     respond with errors
 ```
