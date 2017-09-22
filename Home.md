@@ -8,7 +8,7 @@ A classical album has a composer and many performers, but that information gets 
 * [Database Schema](https://github.com/sonataFarm/sonatafy/wiki/Database-Schema)
 * [Component Hierarchy](https://github.com/sonataFarm/sonatafy/wiki/Component-Hierarchy)
 * [Routes Overview](https://github.com/sonataFarm/sonatafy/wiki/Routes)
-* [API Routes](https://github.com/sonataFarm/sonatafy/wiki/API-Routes)
+* [API Details](https://github.com/sonataFarm/sonatafy/wiki/API-Details)
 * [Sample State Shape](https://github.com/sonataFarm/sonatafy/wiki/Sample-State-Shape)
 
 ## Wishlist
