@@ -10,4 +10,7 @@ A classical album has a composer and many performers, but that information gets 
 * [Routes](https://github.com/sonataFarm/sonatafy/wiki/Routes)
 * [Sample State Shape](https://github.com/sonataFarm/sonatafy/wiki/Sample-State-Shape)
 
+## Wishlist
+* Drag and drop to reorder playlist items
+* Dynamic playlist images
 ## Resources
