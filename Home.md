@@ -1,4 +1,4 @@
-Cue up a masterpiece. Curate a playlist. Share it all with your friends.
+With classical albums and their multiple composers and performers, Spotify doesn't always cut it. Thankfully, there's Sonatafy. Cue up your favorite masterpieces, curate your own playlists, and share it all with your friends.
 
 [Live Demo](#)
 
