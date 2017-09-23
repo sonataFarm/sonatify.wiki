@@ -21,4 +21,7 @@ A classical recording has a composer and one or more performers, but sometimes w
   * https://github.com/jstejada/react-typist
 
 ### User avatars
-  * https://richonrails.com/articles/getting-a-user-s-gravatar
+  * https://richonrails.com/articles/getting-a-user-s-gravatar (various gems exist but seem outdated)
+
+### Misc
+  * redux-form: https://www.npmjs.com/package/redux-form
