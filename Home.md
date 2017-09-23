@@ -14,18 +14,20 @@ A classical recording has a composer and one or more performers, but sometimes w
 ## Wishlist
 * Drag and drop to reorder playlist items
 * Dynamic playlist images
+
 ## Resources
 
-### Dynamic typing
-  * https://www.npmjs.com/package/react-typewriter
-  * https://github.com/jstejada/react-typist
+### Animated typing apps
+  * [react-typewriter](https://www.npmjs.com/package/react-typewriter)
+  * [react-typist](https://github.com/jstejada/react-typist)
 
 ### User avatars
-  * https://richonrails.com/articles/getting-a-user-s-gravatar (various gems exist but seem outdated)
+  * [gravatar tutorial](https://richonrails.com/articles/getting-a-user-s-gravatar) (various gems exist but seem outdated)
 
 ### Animation
-  * https://facebook.github.io/react/docs/animation.html
-  * https://github.com/FormidableLabs/react-animations
+  * [react docs](https://facebook.github.io/react/docs/animation.html)
+  * [react-animations](https://github.com/FormidableLabs/react-animations)
 
 ### Misc
-  * redux-form: https://www.npmjs.com/package/redux-form
+  * [redux-form](https://www.npmjs.com/package/redux-form)
+  * [styled-components](https://www.styled-components.com/docs/basics)
