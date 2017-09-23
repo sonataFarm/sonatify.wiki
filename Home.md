@@ -31,3 +31,4 @@ A classical recording has a composer and one or more performers, but sometimes w
 ### Misc
   * [redux-form](https://www.npmjs.com/package/redux-form)
   * [styled-components](https://www.styled-components.com/docs/basics)
+  * [bootstrap rubygem](https://github.com/twbs/bootstrap-rubygem)
