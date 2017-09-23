@@ -55,9 +55,8 @@
     * ```TrackListItems```
 
 ## LandingPage
-  * ```LandingNavBar```
-    * ```Logo```
+  * ```Masthead```
+    * ```Brand```
     * ```Menu```
       * ```MenuItems```
-    * ```Action```
-      * ```ActionItems```
+  * ```Cover```
