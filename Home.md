@@ -25,6 +25,7 @@ A classical recording has a composer and one or more performers, but sometimes w
 
 ### Animation
   * https://facebook.github.io/react/docs/animation.html
+  * https://github.com/FormidableLabs/react-animations
 
 ### Misc
   * redux-form: https://www.npmjs.com/package/redux-form
