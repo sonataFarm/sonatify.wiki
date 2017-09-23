@@ -24,6 +24,7 @@ A classical recording has a composer and one or more performers, but sometimes w
 ### User avatars
   * [gravatar](https://en.gravatar.com/)
   * [gravatar tutorial](https://richonrails.com/articles/getting-a-user-s-gravatar) (various gems exist but seem outdated)
+  * [MD5 Hash package](https://github.com/blueimp/JavaScript-MD5)
 
 ### Animation
   * [react docs](https://facebook.github.io/react/docs/animation.html)
