@@ -29,6 +29,7 @@ A classical recording has a composer and one or more performers, but sometimes w
 ### Animation
   * [react docs](https://facebook.github.io/react/docs/animation.html)
   * [react-animations](https://github.com/FormidableLabs/react-animations)
+  * [react-transition-group](https://github.com/reactjs/react-transition-group)
 
 ### Misc
   * [redux-form](https://www.npmjs.com/package/redux-form)
