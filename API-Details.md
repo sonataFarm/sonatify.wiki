@@ -44,12 +44,21 @@ Gets current user info (includes followed users):
 ```js
   GET /users/current
   => {
-    "1": {
-      "id": 1,
-      "username": "wolfiemoz",
-      "email": "wamozart@aol.com",
-      "playlists": [767, 296, 294, 566], // ?
-      "followed_users": [299, 306, 690, 835]
+    "user": {
+        "1": {
+        "id": 1,
+        "username": "wolfiemoz",
+        "email": "wamozart@aol.com",
+        "playlists": [767, 296, 294, 566], // ?
+        "followed_users": [299, 306, 690, 835]
+      }
+    }
+    "playlists": {
+      // <normalized hashmap of user's playlists>
+    }
+    "followedUsers": {
+      // <normalized hashmap of followed users>
+      // (only name and image?)
     }
   }
 ```
