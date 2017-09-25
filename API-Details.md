@@ -117,14 +117,19 @@ Gets playlist information:
 ```js
   GET /playlists/511
   => {
-      "511": {
-        "id": 511,
-        "title": "Even-numbered Beethoven Symphonies",
-        "tracks": [555, 338, 502, 388],
-        "user_id": "298", 
-        "image_url": "www.image.com"
+    "playlist":
+        "511": {
+          "id": 511,
+          "title": "Even-numbered Beethoven Symphonies",
+          "tracks": [555, 338, 502, 388],
+          "user_id": "298",
+          "image_url": "www.image.com"
+      },
+    "tracks": {
+      // normalized hashmap of playlist's tracks
     }
 ```
+
 
 ### ```POST /playlists```
 Creates new playlist:
