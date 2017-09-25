@@ -35,7 +35,7 @@ Fetches user information and user's playlists:
       }
     },
     "playlists": {
-      <normalized hashmap of user\'s playlists>
+      <normalized hashmap of user's playlists>
     }
   }
 ```
