@@ -60,6 +60,7 @@ a `playlisting`:
 | title       | string  | not null, index |
 | url         | string  | not null        |
 | album_id    | int     | not null        |
+| ord    | int | not null
 
 a `track`:
 * belongs to `album`
@@ -109,6 +110,7 @@ a `performer`:
 | id           | integer | primary key     |
 | performer_id | integer | not null, index |
 | album_id     | integer | not null, index |
+| ord | integer| not null|
 
 a `credit`:
 * belongs to `performer`
