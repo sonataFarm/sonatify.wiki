@@ -21,16 +21,21 @@ GET    api/performers/:id // get performer info
 ## ```/users```
 
 ### ```GET /users/:id```
-Gets user information:
+Fetches user information and user's playlists:
 ```js
   GET /users/1
   => {
-    "1": {
-      "id": 1,
-      "username": "wolfiemoz",
-      "email": "wamozart@aol.com",
-      "playlists": [767, 296, 294, 566], // ?
-      "image_url": "/fd2575b94e9eae453aa826fbe1c8435caf66dca3"
+    "user": {
+      "1": {
+        "id": 1,
+        "username": "wolfiemoz",
+        "email": "wamozart@aol.com",
+        "playlists": [767, 296, 294, 566], // ?
+        "image_url": "/fd2575b94e9eae453aa826fbe1c8435caf66dca3"
+      }
+    },
+    "playlists": {
+      <normalized hashmap of user\'s playlists>
     }
   }
 ```
