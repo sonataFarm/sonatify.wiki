@@ -121,7 +121,8 @@ Gets playlist information:
         "id": 511,
         "title": "Even-numbered Beethoven Symphonies",
         "tracks": [555, 338, 502, 388],
-        "user_id": "298"
+        "user_id": "298", 
+        "image_url": "www.image.com"
     }
 ```
 
