@@ -14,6 +14,7 @@ A classical recording has a composer and one or more performers, but sometimes w
 ## Wishlist
 * Drag and drop to reorder playlist items
 * Dynamic playlist images
+* Order playlists by most recently updated/listened to
 
 ## Resources
 
