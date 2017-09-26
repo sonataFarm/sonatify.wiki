@@ -27,11 +27,11 @@ Fetches user information and user's playlists:
   => {
     "user": {
       "1": {
-        "id": 1,
-        "username": "wolfiemoz",
-        "email": "wamozart@aol.com",
-        "playlists": [767, 296, 294, 566], // ?
-      }
+          "id": 1,
+          "username": "wolfiemoz",
+          "email": "wamozart@aol.com",
+          "playlists": [767, 296, 294, 566], // ?
+        }
     },
     "playlists": {
       //<normalized hashmap of user's playlists>
